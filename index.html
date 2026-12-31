@@ -202,6 +202,21 @@ section{position:relative;padding:78px 0}
 .free-cta-wide{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .free-cta-wide .btn-free{padding:11px 18px;border-radius:11px;font-weight:800;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
 .free-cta-wide small{display:inline-flex;align-items:center;padding:3px 8px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.04em;background:rgba(255,255,255,.14);color:#F3F6FB}
+.free-paid{margin-top:20px;padding-top:16px;border-top:1px solid rgba(255,255,255,.16)}
+.free-paid-head{margin:0 0 10px;font-size:13.5px;font-weight:800;line-height:1.55;color:#fff;letter-spacing:-.01em}
+.free-paid-list{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.free-paid-list li{display:flex;align-items:center;justify-content:space-between;gap:8px 14px;flex-wrap:wrap;padding:9px 12px;border-radius:12px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16)}
+.free-paid-name{flex:1 1 220px;min-width:0;font-size:12.5px;line-height:1.5;font-weight:600;color:#DCE6F2}
+.free-paid-btns{display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap}
+.free-paid-btns a{display:inline-flex;align-items:center;padding:7px 11px;border-radius:9px;font-size:12px;font-weight:800;text-decoration:none;white-space:nowrap;color:#0E2A38;background:#fff}
+.free-paid-btns a:hover{background:#F4F7FB}
+.free-paid-more{display:flex;gap:6px 14px;flex-wrap:wrap;margin:10px 0 0}
+.free-paid-more a{font-size:12px;font-weight:700;color:#BAE6FD;text-decoration:underline;text-underline-offset:2px}
+.free-cross{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:18px;padding-top:14px;border-top:1px solid rgba(255,255,255,.16)}
+.free-cross-head{flex:1 0 100%;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#9FB3CB}
+.free-cross a{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;font-size:12px;font-weight:700;line-height:1.35;text-decoration:none;color:#E7EEF8;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.2)}
+.free-cross a:hover{background:rgba(255,255,255,.18)}
+@media (max-width:520px){.free-paid-list li{align-items:flex-start}.free-paid-name{flex:1 1 100%}}
 
 /* ------------------------------------------------------------------ products */
 .products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:start}
@@ -589,6 +604,15 @@ footer{background:var(--ink);color:#D1D5DB;margin-top:24px;padding:40px 0 28px}
           <a class="btn btn-free" href="https://zerosetuptools.gumroad.com/l/free-solo-biz-quick-check" data-ko="무료 체크 바로 열기" data-en="Open the free Quick Check">무료 체크 바로 열기</a>
           <span class="free-cta-note" data-ko="ZIP 3개 파일(HTML 앱 1 · 사용 안내 · 라이선스, 28,549 B · 약 28KB) · 가입·결제 없음" data-en="3-file ZIP (one app HTML, how-to, licence; 28,549 B · ~28 KB) · no sign-up, no payment">ZIP 3개 파일(HTML 앱 1 · 사용 안내 · 라이선스, 28,549 B · 약 28KB) · 가입·결제 없음</span>
         </div>
+        <nav class="free-cross" aria-label="Other free tools">
+          <span class="free-cross-head" data-ko="다른 무료 도구 4종" data-en="The other four free tools">다른 무료 도구 4종</span>
+          <a href="https://zerosetuptools.booth.pm/items/9495754" data-ko="F2 확정신고 30초 셀프체크" data-en="F2 Kakutei Shinkoku 30-Second Self-Check">F2 확정신고 30초 셀프체크</a>
+          <a href="https://zerosetuptools.gumroad.com/l/us-schedule-c-30sec-check-2027" data-ko="F3 US Schedule C 30초 체크" data-en="F3 US Schedule C 30-Second Check">F3 US Schedule C 30초 체크</a>
+          <a href="https://zerosetuptools.gumroad.com/l/design-preflight-30sec-check" data-ko="F4 디자인 프리플라이트 체크 (영어판)" data-en="F4 Design Preflight Check (English)">F4 디자인 프리플라이트 체크 (영어판)</a>
+          <a href="https://zerosetuptools.booth.pm/items/9507499" data-ko="F4 디자인 프리플라이트 체크 (일본어판)" data-en="F4 Design Preflight Check (Japanese)">F4 디자인 프리플라이트 체크 (일본어판)</a>
+          <a href="https://zerosetuptools.gumroad.com/l/2027-january-calendar-free" data-ko="F5 2027년 1월 캘린더 (영어판)" data-en="F5 January 2027 Calendar (English)">F5 2027년 1월 캘린더 (영어판)</a>
+          <a href="https://zerosetuptools.booth.pm/items/9573789" data-ko="F5 2027년 1월 캘린더 (일본어판)" data-en="F5 January 2027 Calendar (Japanese)">F5 2027년 1월 캘린더 (일본어판)</a>
+        </nav>
       </div>
       <div class="free-art" aria-hidden="true">
         <svg viewbox="0 0 460 380" role="img" aria-label="Free Quick Check sample result card">
@@ -663,6 +687,15 @@ footer{background:var(--ink);color:#D1D5DB;margin-top:24px;padding:40px 0 28px}
           <a class="btn btn-free" href="https://zerosetuptools.gumroad.com/l/us-schedule-c-30sec-check-2027" data-ko="무료 Schedule C 체크 열기" data-en="Open the free Schedule C check">무료 Schedule C 체크 열기</a>
           <span class="free-cta-note" data-ko="ZIP 4개 파일(HTML 앱 1 · START-HERE · README · LICENSE, 26,650 B · 약 26KB) · 가입·결제 없음" data-en="4-file ZIP (one app HTML, START-HERE, README, licence; 26,650 B · ~26 KB) · no sign-up, no payment">ZIP 4개 파일(HTML 앱 1 · START-HERE · README · LICENSE, 26,650 B · 약 26KB) · 가입·결제 없음</span>
         </div>
+        <nav class="free-cross" aria-label="Other free tools">
+          <span class="free-cross-head" data-ko="다른 무료 도구 4종" data-en="The other four free tools">다른 무료 도구 4종</span>
+          <a href="https://zerosetuptools.gumroad.com/l/free-solo-biz-quick-check" data-ko="F1 마진·세금 30초 체크" data-en="F1 Margin &amp; Tax 30-Second Check">F1 마진·세금 30초 체크</a>
+          <a href="https://zerosetuptools.booth.pm/items/9495754" data-ko="F2 확정신고 30초 셀프체크" data-en="F2 Kakutei Shinkoku 30-Second Self-Check">F2 확정신고 30초 셀프체크</a>
+          <a href="https://zerosetuptools.gumroad.com/l/design-preflight-30sec-check" data-ko="F4 디자인 프리플라이트 체크 (영어판)" data-en="F4 Design Preflight Check (English)">F4 디자인 프리플라이트 체크 (영어판)</a>
+          <a href="https://zerosetuptools.booth.pm/items/9507499" data-ko="F4 디자인 프리플라이트 체크 (일본어판)" data-en="F4 Design Preflight Check (Japanese)">F4 디자인 프리플라이트 체크 (일본어판)</a>
+          <a href="https://zerosetuptools.gumroad.com/l/2027-january-calendar-free" data-ko="F5 2027년 1월 캘린더 (영어판)" data-en="F5 January 2027 Calendar (English)">F5 2027년 1월 캘린더 (영어판)</a>
+          <a href="https://zerosetuptools.booth.pm/items/9573789" data-ko="F5 2027년 1월 캘린더 (일본어판)" data-en="F5 January 2027 Calendar (Japanese)">F5 2027년 1월 캘린더 (일본어판)</a>
+        </nav>
       </div>
       <div class="free-art" aria-hidden="true">
         <svg viewbox="0 0 460 380" role="img" aria-label="Free US Schedule C 30-Second Readiness Check sample result card">
@@ -715,6 +748,15 @@ footer{background:var(--ink);color:#D1D5DB;margin-top:24px;padding:40px 0 28px}
           <a class="btn btn-free" href="https://zerosetuptools.booth.pm/items/9495754" data-ko="BOOTH에서 무료 체크 받기" data-en="Get the free check on BOOTH">BOOTH에서 무료 체크 받기</a>
           <span class="free-cta-note" data-ko="ZIP 3개 파일(HTML 앱 1 · README-JA.md · LICENSE.txt, 약 20KB) · BOOTH 무료 ¥0 · 가입 없음" data-en="3-file ZIP (one app HTML, README-JA.md, LICENSE.txt; ~20 KB) · free ¥0 on BOOTH · no sign-up">ZIP 3개 파일(HTML 앱 1 · README-JA.md · LICENSE.txt, 약 20KB) · BOOTH 무료 ¥0 · 가입 없음</span>
         </div>
+        <nav class="free-cross" aria-label="Other free tools">
+          <span class="free-cross-head" data-ko="다른 무료 도구 4종" data-en="The other four free tools">다른 무료 도구 4종</span>
+          <a href="https://zerosetuptools.gumroad.com/l/free-solo-biz-quick-check" data-ko="F1 마진·세금 30초 체크" data-en="F1 Margin &amp; Tax 30-Second Check">F1 마진·세금 30초 체크</a>
+          <a href="https://zerosetuptools.gumroad.com/l/us-schedule-c-30sec-check-2027" data-ko="F3 US Schedule C 30초 체크" data-en="F3 US Schedule C 30-Second Check">F3 US Schedule C 30초 체크</a>
+          <a href="https://zerosetuptools.gumroad.com/l/design-preflight-30sec-check" data-ko="F4 디자인 프리플라이트 체크 (영어판)" data-en="F4 Design Preflight Check (English)">F4 디자인 프리플라이트 체크 (영어판)</a>
+          <a href="https://zerosetuptools.booth.pm/items/9507499" data-ko="F4 디자인 프리플라이트 체크 (일본어판)" data-en="F4 Design Preflight Check (Japanese)">F4 디자인 프리플라이트 체크 (일본어판)</a>
+          <a href="https://zerosetuptools.gumroad.com/l/2027-january-calendar-free" data-ko="F5 2027년 1월 캘린더 (영어판)" data-en="F5 January 2027 Calendar (English)">F5 2027년 1월 캘린더 (영어판)</a>
+          <a href="https://zerosetuptools.booth.pm/items/9573789" data-ko="F5 2027년 1월 캘린더 (일본어판)" data-en="F5 January 2027 Calendar (Japanese)">F5 2027년 1월 캘린더 (일본어판)</a>
+        </nav>
       </div>
       <div class="free-art" aria-hidden="true">
         <svg viewbox="0 0 460 380" role="img" aria-label="Free Kakutei Shinkoku 30-Second Self-Check 2027 sample result card">
@@ -771,6 +813,14 @@ footer{background:var(--ink);color:#D1D5DB;margin-top:24px;padding:40px 0 28px}
           </div>
           <span class="free-cta-note" data-ko="ZIP 4개 파일(HTML 앱 1 · START-HERE · README · LICENSE) · 영어판 $0+ 30,498 B · 일본어판 ¥0 31,716 B · 가입·결제 없음" data-en="4-file ZIP (one app HTML, START-HERE, README, licence) · $0+ EN 30,498 B · ¥0 JA 31,716 B · no sign-up, no payment">ZIP 4개 파일(HTML 앱 1 · START-HERE · README · LICENSE) · 영어판 $0+ 30,498 B · 일본어판 ¥0 31,716 B · 가입·결제 없음</span>
         </div>
+        <nav class="free-cross" aria-label="Other free tools">
+          <span class="free-cross-head" data-ko="다른 무료 도구 4종" data-en="The other four free tools">다른 무료 도구 4종</span>
+          <a href="https://zerosetuptools.gumroad.com/l/free-solo-biz-quick-check" data-ko="F1 마진·세금 30초 체크" data-en="F1 Margin &amp; Tax 30-Second Check">F1 마진·세금 30초 체크</a>
+          <a href="https://zerosetuptools.booth.pm/items/9495754" data-ko="F2 확정신고 30초 셀프체크" data-en="F2 Kakutei Shinkoku 30-Second Self-Check">F2 확정신고 30초 셀프체크</a>
+          <a href="https://zerosetuptools.gumroad.com/l/us-schedule-c-30sec-check-2027" data-ko="F3 US Schedule C 30초 체크" data-en="F3 US Schedule C 30-Second Check">F3 US Schedule C 30초 체크</a>
+          <a href="https://zerosetuptools.gumroad.com/l/2027-january-calendar-free" data-ko="F5 2027년 1월 캘린더 (영어판)" data-en="F5 January 2027 Calendar (English)">F5 2027년 1월 캘린더 (영어판)</a>
+          <a href="https://zerosetuptools.booth.pm/items/9573789" data-ko="F5 2027년 1월 캘린더 (일본어판)" data-en="F5 January 2027 Calendar (Japanese)">F5 2027년 1월 캘린더 (일본어판)</a>
+        </nav>
       </div>
       <div class="free-art" aria-hidden="true">
         <svg viewbox="0 0 460 380" role="img" aria-label="Free Design Preflight and WCAG Contrast Check sample result card">
@@ -827,6 +877,39 @@ footer{background:var(--ink);color:#D1D5DB;margin-top:24px;padding:40px 0 28px}
           </div>
           <span class="free-cta-note" data-ko="ZIP EN 6개 파일 1,075,361 B · JP 5개 파일 873,997 B · 영어판 $0+ · 일본어판 ¥0 · 가입·결제 없음" data-en="ZIP EN 6 files, 1,075,361 B · JP 5 files, 873,997 B · $0+ EN · ¥0 JA · no sign-up, no payment">ZIP EN 6개 파일 1,075,361 B · JP 5개 파일 873,997 B · 영어판 $0+ · 일본어판 ¥0 · 가입·결제 없음</span>
         </div>
+        <div class="free-paid">
+          <p class="free-paid-head" data-ko="2027년 완전판으로 이어가기: C1 미니멀 캘린더, C2 수채 캘린더, I1 미니멀 그래픽 80종, S2 스케치 스티커 24종. 네 가지 모두 Gumroad $2 · BOOTH ¥300 단일가이며 할인 코드는 없습니다." data-en="Continue to the full 2027 editions: C1 Minimal calendars, C2 Watercolor calendars, the I1 Minimal Graphics Pack of 80 assets and the S2 Sketch Stickers of 24 designs. All four are a single price of $2 on Gumroad and ¥300 on BOOTH, with no discount code.">2027년 완전판으로 이어가기: C1 미니멀 캘린더, C2 수채 캘린더, I1 미니멀 그래픽 80종, S2 스케치 스티커 24종. 네 가지 모두 Gumroad $2 · BOOTH ¥300 단일가이며 할인 코드는 없습니다.</p>
+          <ul class="free-paid-list">
+            <li>
+              <span class="free-paid-name" data-ko="C1 미니멀 2027 공휴일 캘린더: 한국 + 일본 + 미국 (16쪽, PDF 4종, 벽걸이 A3)" data-en="C1 Minimal 2027 Holiday Calendar: Korea + Japan + United States (16 pages, 4 PDFs, A3 wall poster)">C1 미니멀 2027 공휴일 캘린더: 한국 + 일본 + 미국 (16쪽, PDF 4종, 벽걸이 A3)</span>
+              <span class="free-paid-btns"><a href="https://zerosetuptools.gumroad.com/l/2027-korea-japan-us-holiday-calendar" data-ko="Gumroad $2" data-en="Gumroad $2">Gumroad $2</a><a href="https://zerosetuptools.booth.pm/items/9518356" data-ko="BOOTH ¥300" data-en="BOOTH ¥300">BOOTH ¥300</a></span>
+            </li>
+            <li>
+              <span class="free-paid-name" data-ko="C2 수채 보태니컬 2027 공휴일 캘린더: 한국 + 일본 + 미국 (17쪽, PDF 4종, 스티커 25종, 벽걸이 A3)" data-en="C2 Watercolor Botanical 2027 Holiday Calendar: Korea + Japan + United States (17 pages, 4 PDFs, 25 stickers, A3 wall poster)">C2 수채 보태니컬 2027 공휴일 캘린더: 한국 + 일본 + 미국 (17쪽, PDF 4종, 스티커 25종, 벽걸이 A3)</span>
+              <span class="free-paid-btns"><a href="https://zerosetuptools.gumroad.com/l/2027-korea-japan-us-watercolor-calendar" data-ko="Gumroad $2" data-en="Gumroad $2">Gumroad $2</a><a href="https://zerosetuptools.booth.pm/items/9518871" data-ko="BOOTH ¥300" data-en="BOOTH ¥300">BOOTH ¥300</a></span>
+            </li>
+            <li>
+              <span class="free-paid-name" data-ko="I1 미니멀 그래픽 에셋 80종 (일러스트 30, SVG 아이콘 24, 스티커 16, 배경화면 10)" data-en="I1 Minimal Graphics Pack, 80 assets (30 illustrations, 24 SVG icons, 16 stickers, 10 wallpapers)">I1 미니멀 그래픽 에셋 80종 (일러스트 30, SVG 아이콘 24, 스티커 16, 배경화면 10)</span>
+              <span class="free-paid-btns"><a href="https://zerosetuptools.gumroad.com/l/minimal-graphics-pack-80" data-ko="Gumroad $2" data-en="Gumroad $2">Gumroad $2</a><a href="https://zerosetuptools.booth.pm/items/9519059" data-ko="BOOTH ¥300" data-en="BOOTH ¥300">BOOTH ¥300</a></span>
+            </li>
+            <li>
+              <span class="free-paid-name" data-ko="S2 2027 스케치 스티커 24종 (월별 테마 16종 + 상시 모티프 8종, 투명 PNG 24장, A4·US Letter 인쇄 시트)" data-en="S2 2027 Sketch Stickers, 24 designs (16 monthly themes + 8 everyday favorites, 24 transparent PNGs, A4 and US Letter print sheets)">S2 2027 스케치 스티커 24종 (월별 테마 16종 + 상시 모티프 8종, 투명 PNG 24장, A4·US Letter 인쇄 시트)</span>
+              <span class="free-paid-btns"><a href="https://zerosetuptools.gumroad.com/l/2027-sketch-stickers" data-ko="Gumroad $2 (영어판)" data-en="Gumroad $2 (English edition)">Gumroad $2 (영어판)</a><a href="https://zerosetuptools.booth.pm/items/9560789" data-ko="BOOTH ¥300 (일본어판)" data-en="BOOTH ¥300 (Japanese edition)">BOOTH ¥300 (일본어판)</a></span>
+            </li>
+          </ul>
+          <p class="free-paid-more">
+            <a href="#calendar-graphics-lineup" data-ko="다른 국가 조합(C1·C2 A·B·C)과 I1 단품 3세트 보기" data-en="See the other country pairs (C1 and C2 A·B·C) and the three I1 single sets">다른 국가 조합(C1·C2 A·B·C)과 I1 단품 3세트 보기</a>
+            <a href="#sketch-stickers-lineup" data-ko="S2 스케치 스티커 카드 두 장 보기" data-en="See both S2 Sketch Stickers cards">S2 스케치 스티커 카드 두 장 보기</a>
+          </p>
+        </div>
+        <nav class="free-cross" aria-label="Other free tools">
+          <span class="free-cross-head" data-ko="다른 무료 도구 4종" data-en="The other four free tools">다른 무료 도구 4종</span>
+          <a href="https://zerosetuptools.gumroad.com/l/free-solo-biz-quick-check" data-ko="F1 마진·세금 30초 체크" data-en="F1 Margin &amp; Tax 30-Second Check">F1 마진·세금 30초 체크</a>
+          <a href="https://zerosetuptools.booth.pm/items/9495754" data-ko="F2 확정신고 30초 셀프체크" data-en="F2 Kakutei Shinkoku 30-Second Self-Check">F2 확정신고 30초 셀프체크</a>
+          <a href="https://zerosetuptools.gumroad.com/l/us-schedule-c-30sec-check-2027" data-ko="F3 US Schedule C 30초 체크" data-en="F3 US Schedule C 30-Second Check">F3 US Schedule C 30초 체크</a>
+          <a href="https://zerosetuptools.gumroad.com/l/design-preflight-30sec-check" data-ko="F4 디자인 프리플라이트 체크 (영어판)" data-en="F4 Design Preflight Check (English)">F4 디자인 프리플라이트 체크 (영어판)</a>
+          <a href="https://zerosetuptools.booth.pm/items/9507499" data-ko="F4 디자인 프리플라이트 체크 (일본어판)" data-en="F4 Design Preflight Check (Japanese)">F4 디자인 프리플라이트 체크 (일본어판)</a>
+        </nav>
       </div>
       <div class="free-art" aria-hidden="true">
         <svg viewbox="0 0 460 380" role="img" aria-label="Free January 2027 sample calendar preview card">
